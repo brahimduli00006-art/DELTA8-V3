@@ -1,0 +1,52 @@
+Test UART simulée · lot de 5
+W puis B · 5 vecteur(s) conformes
+R · 5 vecteur(s) conformes
+C · 5 vecteur(s) conformes
+K · 5 vecteur(s) conformes
+P puis R · 5 vecteur(s) conformes
+P puis K · 5 vecteur(s) conformes
+Z puis R · 5 vecteur(s) conformes
+INT8 q=0 · 5 vecteur(s) conformes
+INT8 q=3 · 5 vecteur(s) conformes
+INT8 q=7 · 5 vecteur(s) conformes
+F puis S[0] et B · 3 vecteur(s) conformes
+S[1] puis R · 3 vecteur(s) conformes
+H[0] puis R · 3 vecteur(s) conformes
+H[1] puis K · 3 vecteur(s) conformes
+Magasin testé sur deux emplacements.
+UART V3 · réponses conformes
+Test UART simulée · lot de 512
+W puis B · 512 vecteur(s) conformes
+R · 512 vecteur(s) conformes
+C · 512 vecteur(s) conformes
+K · 512 vecteur(s) conformes
+P puis R · 512 vecteur(s) conformes
+P puis K · 512 vecteur(s) conformes
+Z puis R · 512 vecteur(s) conformes
+INT8 q=0 · 512 vecteur(s) conformes
+INT8 q=3 · 512 vecteur(s) conformes
+INT8 q=7 · 512 vecteur(s) conformes
+F puis S[0] et B · 3 vecteur(s) conformes
+S[1] puis R · 3 vecteur(s) conformes
+H[0] puis R · 3 vecteur(s) conformes
+H[1] puis K · 3 vecteur(s) conformes
+Magasin testé sur deux emplacements.
+UART V3 · réponses conformes
+Test UART simulée · lot de 511
+W puis B · 511 vecteur(s) conformes
+R · 511 vecteur(s) conformes
+C · 511 vecteur(s) conformes
+K · 511 vecteur(s) conformes
+P puis R · 511 vecteur(s) conformes
+P puis K · 511 vecteur(s) conformes
+Z puis R · 511 vecteur(s) conformes
+INT8 q=0 · 511 vecteur(s) conformes
+INT8 q=3 · 511 vecteur(s) conformes
+INT8 q=7 · 511 vecteur(s) conformes
+F puis S[0] et B · 3 vecteur(s) conformes
+S[1] puis R · 3 vecteur(s) conformes
+H[0] puis R · 3 vecteur(s) conformes
+H[1] puis K · 3 vecteur(s) conformes
+Magasin testé sur deux emplacements.
+UART V3 · réponses conformes
+OK · tous les décalages INT8 en chargement et réutilisation, avant, pendant et après ReLU.

@@ -1,0 +1,9 @@
+Extrêmes INT4 et INT8 | 256 vecteurs conformes
+Multiplications isolées | 4 096 couples par position, 32 positions | 16384 vecteurs conformes
+Pauses et reprises | 500 matrices | 50000 vecteurs conformes
+24 resets en rafale | 69 requêtes en vol annulées | reprises conformes
+Aléatoire | 10 000 vecteurs | 10004 cycles avec 1 chargement et vidange | 9999/9999 paires acceptées sur deux fronts consécutifs
+Variations ±1 ou 0 | 10 000 vecteurs | 10004 cycles avec 1 chargement et vidange | 9999/9999 paires acceptées sur deux fronts consécutifs
+Constant | 10 000 vecteurs | 10004 cycles avec 1 chargement et vidange | 9999/9999 paires acceptées sur deux fronts consécutifs
+Latence acceptation → done (écart de fronts) | min 3 | max 3 cycles | maximum en vol après front 3
+OK | 96919 vecteurs | 775352 résultats INT16 conformes | 631 chargements | 69 annulations exclues du total vérifié

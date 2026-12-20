@@ -1,0 +1,10 @@
+Digits 8 × 8, 1437 images pour l’entraînement, 360 pour le test.
+Couche 64 → 16 | 32 lots × 360 images | run à done inclus 185 cycles par lot | 5920 cycles de calcul | 5952 avec les poids
+Couche 16 → 10 | 8 lots × 360 images | run à done inclus 185 cycles par lot | 1480 cycles de calcul | 1488 avec les poids
+Flottant sur CPU : 339/360 corrects (94.17%).
+Quantifié, RTL + CPU : 342/360 corrects (95.00%).
+14400 vecteurs, 115200 résultats INT16 conformes à NumPy.
+RTL batch2 | poids 40 | écritures de vecteurs 14400 | run à done inclus 7400 | lectures de résultats 14400 | total 36240 cycles.
+Calcul avec chargement des poids, hors transferts des vecteurs et résultats | V2 recomptée 42298 cycles | V3 mesurée en simulation 7440 cycles.
+À fréquence identique, rapport V2/V3 de 5.6852 et réduction de 82.41 % des cycles sur ce périmètre.
+Les compteurs excluent toute liaison externe, le cumul des tuiles, les biais, les échelles, ReLU et argmax.

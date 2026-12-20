@@ -1,0 +1,1 @@
+V3 | 512 vecteurs | 4096 résultats conformes | W 2160 cycles | lot 1230567 cycles | total 1232727 cycles | 102.727 ms

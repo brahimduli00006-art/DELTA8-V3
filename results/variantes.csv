@@ -1,0 +1,7 @@
+﻿Variante;Graine;LC;DSP;EBR;SPRAM;PLL;Cible_MHz;Fmax_estimee_MHz
+single;1;2073;8;20;0;0;12;40.101
+dual;1;4077;8;20;0;0;12;38.613
+max;1;4609;8;30;4;0;12;36.121
+ia;1;5100;8;30;4;0;12;36.312
+expert_7_router1;7;5175;8;30;4;0;12;32.106
+fast;7;5176;8;30;4;1;24;31.611

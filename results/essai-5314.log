@@ -1,0 +1,56 @@
+Info: constrained 'CLK' to bel 'X12/Y31/io1'
+Info: constrained 'RX' to bel 'X13/Y0/io1'
+Info: constrained 'TX' to bel 'X15/Y0/io0'
+
+Info: Packing constants..
+Info: Packing IOs..
+Info: Packing LUT-FFs..
+Info:     3360 LCs used as LUT4 only
+Info:     1628 LCs used as LUT4 and DFF
+Info: Packing non-LUT FFs..
+Info:      260 LCs used as DFF only
+Info: Packing carries..
+Info:       67 LCs used as CARRY only
+Info: Packing indirect carry+LUT pairs...
+Info:       35 LUTs merged into carry LCs
+Info: Packing RAMs..
+Info: Placing PLLs..
+Info: Packing special functions..
+Info: Packing PLLs..
+Info: Promoting globals..
+Info: promoting CLK$SB_IO_IN (fanout 1960)
+Info: promoting boot_SB_LUT4_I3_O[3] [reset] (fanout 749)
+Info: promoting stream_SB_LUT4_I2_O_SB_LUT4_O_I1_SB_LUT4_I2_I3_SB_LUT4_I3_O [cen] (fanout 128)
+Info: promoting load_w_SB_LUT4_I1_1_O[2] [cen] (fanout 128)
+Info: promoting unit3.channel[0].even.core.valid_SB_LUT4_I2_O [cen] (fanout 112)
+Info: promoting unit3.channel[1].odd.core.valid_SB_LUT4_I2_O [cen] (fanout 112)
+Info: Constraining chains...
+Info:       32 LCs used to legalise carry chains.
+Info: Checksum: 0x9b2c5a48
+
+Info: Device utilisation:
+Info: 	         ICESTORM_LC:    5314/   5280   100%
+Info: 	        ICESTORM_RAM:      30/     30   100%
+Info: 	               SB_IO:       3/     39     7%
+Info: 	               SB_GB:       6/      8    75%
+Info: 	        ICESTORM_PLL:       0/      1     0%
+Info: 	         SB_WARMBOOT:       0/      1     0%
+Info: 	        ICESTORM_DSP:       8/      8   100%
+Info: 	      ICESTORM_HFOSC:       0/      1     0%
+Info: 	      ICESTORM_LFOSC:       0/      1     0%
+Info: 	              SB_I2C:       0/      2     0%
+Info: 	              SB_SPI:       0/      2     0%
+Info: 	              IO_I3C:       0/      2     0%
+Info: 	         SB_LEDDA_IP:       0/      1     0%
+Info: 	         SB_RGBA_DRV:       0/      1     0%
+Info: 	      ICESTORM_SPRAM:       4/      4   100%
+
+Info: Placed 3 cells based on constraints.
+Info: Creating initial analytic placement for 3827 cells, random placement wirelen = 132678.
+Info:     at initial placer iter 0, wirelen = 732
+Info:     at initial placer iter 1, wirelen = 724
+Info:     at initial placer iter 2, wirelen = 728
+Info:     at initial placer iter 3, wirelen = 727
+Info: Running main analytical placer, max placement attempts per cell = 3597903.
+ERROR: Failed to expand region (0, 0) |_> (25, 31) of 5314 ICESTORM_LCs
+0 warnings, 1 error

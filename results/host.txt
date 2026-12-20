@@ -1,0 +1,16 @@
+W puis B · 512 vecteur(s) conformes
+R · 512 vecteur(s) conformes
+C · 512 vecteur(s) conformes
+K · 512 vecteur(s) conformes
+P puis R · 512 vecteur(s) conformes
+P puis K · 512 vecteur(s) conformes
+Z puis R · 512 vecteur(s) conformes
+INT8 q=0 · 512 vecteur(s) conformes
+INT8 q=3 · 512 vecteur(s) conformes
+INT8 q=7 · 512 vecteur(s) conformes
+F puis S[0] et B · 3 vecteur(s) conformes
+S[1] puis R · 3 vecteur(s) conformes
+H[0] puis R · 3 vecteur(s) conformes
+H[1] puis K · 3 vecteur(s) conformes
+Magasin testé sur deux emplacements.
+HORS LIGNE · modèle Python conforme, aucun test matériel

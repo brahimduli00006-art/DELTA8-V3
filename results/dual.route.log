@@ -1,0 +1,321 @@
+Info: constrained 'CLK' to bel 'X12/Y31/io1'
+Info: constrained 'RX' to bel 'X13/Y0/io1'
+Info: constrained 'TX' to bel 'X15/Y0/io0'
+
+Info: Packing constants..
+Info: Packing IOs..
+Info: Packing LUT-FFs..
+Info:     2264 LCs used as LUT4 only
+Info:     1530 LCs used as LUT4 and DFF
+Info: Packing non-LUT FFs..
+Info:      245 LCs used as DFF only
+Info: Packing carries..
+Info:       30 LCs used as CARRY only
+Info: Packing indirect carry+LUT pairs...
+Info:       21 LUTs merged into carry LCs
+Info: Packing RAMs..
+Info: Placing PLLs..
+Info: Packing special functions..
+Info: Packing PLLs..
+Info: Promoting globals..
+Info: promoting CLK$SB_IO_IN (fanout 1823)
+Info: promoting classes_SB_LUT4_I2_O[0] [reset] (fanout 631)
+Info: promoting state_SB_DFF_Q_6_D_SB_LUT4_O_I3_SB_LUT4_I1_O_SB_LUT4_I2_O_SB_LUT4_I3_I2_SB_LUT4_I3_O [cen] (fanout 128)
+Info: promoting count_SB_DFFESR_Q_8_E_SB_LUT4_O_I1_SB_LUT4_I3_O [cen] (fanout 128)
+Info: promoting load_w_SB_LUT4_I1_2_O [cen] (fanout 128)
+Info: promoting unit3.channel[1].odd.core.valid_SB_LUT4_I2_O [cen] (fanout 112)
+Info: Constraining chains...
+Info:       27 LCs used to legalise carry chains.
+Info: Checksum: 0x81131753
+
+Info: Device utilisation:
+Info: 	         ICESTORM_LC:    4077/   5280    77%
+Info: 	        ICESTORM_RAM:      20/     30    66%
+Info: 	               SB_IO:       3/     39     7%
+Info: 	               SB_GB:       6/      8    75%
+Info: 	        ICESTORM_PLL:       0/      1     0%
+Info: 	         SB_WARMBOOT:       0/      1     0%
+Info: 	        ICESTORM_DSP:       8/      8   100%
+Info: 	      ICESTORM_HFOSC:       0/      1     0%
+Info: 	      ICESTORM_LFOSC:       0/      1     0%
+Info: 	              SB_I2C:       0/      2     0%
+Info: 	              SB_SPI:       0/      2     0%
+Info: 	              IO_I3C:       0/      2     0%
+Info: 	         SB_LEDDA_IP:       0/      1     0%
+Info: 	         SB_RGBA_DRV:       0/      1     0%
+Info: 	      ICESTORM_SPRAM:       0/      4     0%
+
+Info: Placed 3 cells based on constraints.
+Info: Creating initial analytic placement for 2818 cells, random placement wirelen = 103631.
+Info:     at initial placer iter 0, wirelen = 661
+Info:     at initial placer iter 1, wirelen = 664
+Info:     at initial placer iter 2, wirelen = 661
+Info:     at initial placer iter 3, wirelen = 668
+Info: Running main analytical placer, max placement attempts per cell = 2115624.
+Info:     at iteration #1, type ALL: wirelen solved = 661, spread = 39323, legal = 41610; time = 1.24s
+Info:     at iteration #2, type ALL: wirelen solved = 1087, spread = 34709, legal = 37523; time = 0.81s
+Info:     at iteration #3, type ALL: wirelen solved = 2314, spread = 31845, legal = 35857; time = 0.81s
+Info:     at iteration #4, type ALL: wirelen solved = 3032, spread = 31947, legal = 36363; time = 0.72s
+Info:     at iteration #5, type ALL: wirelen solved = 4549, spread = 30925, legal = 35059; time = 0.83s
+Info:     at iteration #6, type ALL: wirelen solved = 6999, spread = 29855, legal = 34331; time = 0.67s
+Info:     at iteration #7, type ALL: wirelen solved = 7427, spread = 28661, legal = 33850; time = 0.65s
+Info:     at iteration #8, type ALL: wirelen solved = 9624, spread = 28382, legal = 33616; time = 1.07s
+Info:     at iteration #9, type ALL: wirelen solved = 9938, spread = 27962, legal = 32587; time = 0.80s
+Info:     at iteration #10, type ALL: wirelen solved = 10524, spread = 27071, legal = 32547; time = 0.69s
+Info:     at iteration #11, type ALL: wirelen solved = 12295, spread = 26193, legal = 30816; time = 0.72s
+Info:     at iteration #12, type ALL: wirelen solved = 12042, spread = 26286, legal = 30496; time = 0.70s
+Info:     at iteration #13, type ALL: wirelen solved = 12427, spread = 26581, legal = 30309; time = 0.71s
+Info:     at iteration #14, type ALL: wirelen solved = 13233, spread = 26197, legal = 31984; time = 0.70s
+Info:     at iteration #15, type ALL: wirelen solved = 13090, spread = 25791, legal = 30599; time = 0.65s
+Info:     at iteration #16, type ALL: wirelen solved = 13319, spread = 26651, legal = 31454; time = 0.63s
+Info:     at iteration #17, type ALL: wirelen solved = 13251, spread = 26370, legal = 31682; time = 0.71s
+Info:     at iteration #18, type ALL: wirelen solved = 14049, spread = 26551, legal = 31474; time = 0.77s
+Info: HeAP Placer Time: 16.61s
+Info:   of which solving equations: 5.40s
+Info:   of which spreading cells: 0.27s
+Info:   of which strict legalisation: 9.84s
+
+Info: Running simulated annealing placer for refinement.
+Info:   at iteration #1: temp = 0.000000, timing cost = 207, wirelen = 30309
+Info:   at iteration #5: temp = 0.000000, timing cost = 978, wirelen = 24095
+Info:   at iteration #10: temp = 0.000000, timing cost = 877, wirelen = 22762
+Info:   at iteration #15: temp = 0.000000, timing cost = 773, wirelen = 22221
+Info:   at iteration #20: temp = 0.000000, timing cost = 727, wirelen = 21928
+Info:   at iteration #24: temp = 0.000000, timing cost = 718, wirelen = 21888 
+Info: SA placement time 11.02s
+
+Info: Max frequency for clock 'CLK$SB_IO_IN_$glb_clk': 36.98 MHz (PASS at 12.00 MHz)
+
+Info: Max delay <async>                       -> posedge CLK$SB_IO_IN_$glb_clk: 4.13 ns
+Info: Max delay posedge CLK$SB_IO_IN_$glb_clk -> <async>                      : 11.74 ns
+
+Info: Slack histogram:
+Info:  legend: * represents 14 endpoint(s)
+Info:          + represents [1,14) endpoint(s)
+Info: [ 56290,  57493) |*****+
+Info: [ 57493,  58696) |****+
+Info: [ 58696,  59899) |**+
+Info: [ 59899,  61102) |*********+
+Info: [ 61102,  62305) |************************+
+Info: [ 62305,  63508) |*****************************+
+Info: [ 63508,  64711) |*************************+
+Info: [ 64711,  65914) |*************************+
+Info: [ 65914,  67117) |****************************************************+
+Info: [ 67117,  68320) |**********+
+Info: [ 68320,  69523) |************+
+Info: [ 69523,  70726) |***************+
+Info: [ 70726,  71929) |***************+
+Info: [ 71929,  73132) |*************************+
+Info: [ 73132,  74335) |**************************+
+Info: [ 74335,  75538) |********************************************+
+Info: [ 75538,  76741) |************************************************************ 
+Info: [ 76741,  77944) |*****************************************************+
+Info: [ 77944,  79147) |**********************************************************+
+Info: [ 79147,  80350) |****************************+
+Info: Checksum: 0xa1902346
+
+Info: Routing..
+Info: Setting up routing queue.
+Info: Routing 16407 arcs.
+Info:            |   (re-)routed arcs  |   delta    | remaining|       time spent     |
+Info:    IterCnt |  w/ripup   wo/ripup |  w/r  wo/r |      arcs| batch(sec) total(sec)|
+Info:       1000 |       13        986 |   13   986 |     15427|       1.13       1.13|
+Info:       2000 |       45       1954 |   32   968 |     14509|       1.16       2.29|
+Info:       3000 |      104       2895 |   59   941 |     13636|       0.81       3.10|
+Info:       4000 |      194       3805 |   90   910 |     12862|       1.22       4.31|
+Info:       5000 |      313       4686 |  119   881 |     12118|       0.58       4.90|
+Info:       6000 |      476       5508 |  163   822 |     11508|       0.65       5.55|
+Info:       7000 |      621       6270 |  145   762 |     10801|       0.41       5.96|
+Info:       8000 |      839       6974 |  218   704 |     10159|       0.97       6.92|
+Info:       9000 |      983       7748 |  144   774 |      9437|       0.34       7.27|
+Info:      10000 |     1184       8497 |  201   749 |      8870|       0.46       7.73|
+Info:      11000 |     1443       9202 |  259   705 |      8421|       0.55       8.27|
+Info:      12000 |     1753       9867 |  310   665 |      7962|       1.10       9.37|
+Info:      13000 |     2020      10572 |  267   705 |      7479|       0.49       9.87|
+Info:      14000 |     2300      11281 |  280   709 |      7079|       0.70      10.57|
+Info:      15000 |     2558      12012 |  258   731 |      6731|       1.02      11.58|
+Info:      16000 |     2835      12718 |  277   706 |      6267|       0.52      12.11|
+Info:      17000 |     3168      13378 |  333   660 |      5984|       0.64      12.74|
+Info:      18000 |     3510      14036 |  342   658 |      5750|       0.61      13.36|
+Info:      19000 |     3830      14716 |  320   680 |      5496|       1.13      14.49|
+Info:      20000 |     4197      15349 |  367   633 |      5347|       0.91      15.40|
+Info:      21000 |     4597      15949 |  400   600 |      5241|       1.33      16.74|
+Info:      22000 |     4969      16577 |  372   628 |      5088|       0.73      17.47|
+Info:      23000 |     5361      17185 |  392   608 |      4954|       1.30      18.77|
+Info:      24000 |     5777      17758 |  416   573 |      4791|       0.65      19.42|
+Info:      25000 |     6201      18321 |  424   563 |      4627|       0.71      20.13|
+Info:      26000 |     6639      18883 |  438   562 |      4460|       1.05      21.19|
+Info:      27000 |     7045      19453 |  406   570 |      4316|       0.87      22.06|
+Info:      28000 |     7481      20004 |  436   551 |      4155|       1.37      23.42|
+Info:      29000 |     7909      20576 |  428   572 |      4118|       1.27      24.69|
+Info:      30000 |     8309      21176 |  400   600 |      3977|       1.42      26.11|
+Info:      31000 |     8766      21665 |  457   489 |      3847|       1.40      27.51|
+Info:      32000 |     9181      22211 |  415   546 |      3673|       0.99      28.50|
+Info:      33000 |     9598      22748 |  417   537 |      3471|       0.74      29.24|
+Info:      34000 |    10059      23250 |  461   502 |      3379|       1.36      30.59|
+Info:      35000 |    10472      23770 |  413   520 |      3196|       0.76      31.36|
+Info:      36000 |    10875      24367 |  403   597 |      3167|       0.73      32.08|
+Info:      37000 |    11257      24985 |  382   618 |      3152|       0.77      32.86|
+Info:      38000 |    11689      25542 |  432   557 |      3011|       0.62      33.48|
+Info:      39000 |    12123      26108 |  434   566 |      3003|       0.97      34.45|
+Info:      40000 |    12590      26641 |  467   533 |      2987|       1.03      35.48|
+Info:      41000 |    13026      27136 |  436   495 |      2840|       1.08      36.56|
+Info:      42000 |    13432      27730 |  406   594 |      2837|       0.87      37.43|
+Info:      43000 |    13920      28242 |  488   512 |      2793|       1.18      38.61|
+Info:      44000 |    14423      28719 |  503   477 |      2728|       0.98      39.60|
+Info:      45000 |    14944      29186 |  521   467 |      2635|       1.07      40.66|
+Info:      46000 |    15435      29695 |  491   509 |      2598|       0.94      41.60|
+Info:      47000 |    15915      30215 |  480   520 |      2586|       0.98      42.58|
+Info:      48000 |    16400      30727 |  485   512 |      2493|       1.17      43.75|
+Info:      49000 |    16933      31194 |  533   467 |      2513|       1.08      44.83|
+Info:      50000 |    17414      31713 |  481   519 |      2481|       0.95      45.78|
+Info:      51000 |    17875      32252 |  461   539 |      2516|       0.94      46.72|
+Info:      52000 |    18320      32807 |  445   555 |      2480|       0.97      47.69|
+Info:      53000 |    18717      33355 |  397   548 |      2289|       0.81      48.50|
+Info:      54000 |    19229      33843 |  512   488 |      2205|       1.10      49.60|
+Info:      55000 |    19690      34380 |  461   537 |      2155|       0.82      50.41|
+Info:      56000 |    20229      34827 |  539   447 |      2048|       1.22      51.64|
+Info:      57000 |    20674      35355 |  445   528 |      1903|       0.86      52.49|
+Info:      58000 |    21155      35822 |  481   467 |      1723|       1.33      53.82|
+Info:      59000 |    21602      36369 |  447   547 |      1548|       0.83      54.65|
+Info:      60000 |    22067      36885 |  465   516 |      1358|       0.79      55.44|
+Info:      61000 |    22542      37410 |  475   525 |      1284|       1.25      56.69|
+Info:      62000 |    23011      37941 |  469   531 |      1250|       1.24      57.94|
+Info:      63000 |    23582      38370 |  571   429 |      1196|       0.90      58.84|
+Info:      64000 |    24049      38887 |  467   517 |       824|       0.58      59.42|
+Info:      65000 |    24478      39458 |  429   571 |       466|       0.68      60.10|
+Info:      66000 |    24847      40088 |  369   630 |       209|       1.18      61.28|
+Info:      66852 |    25189      40599 |  342   511 |         0|       1.01      62.29|
+Info: Routing complete.
+Info: Router1 time 62.29s
+Info: Checksum: 0x44facf4b
+
+Info: Critical path report for clock 'CLK$SB_IO_IN_$glb_clk' (posedge -> posedge):
+Info:       type curr  total name
+Info:   clk-to-q  1.39  1.39 Source unit3.channel[1].odd.core.ext[3]_SB_DFFE_Q_6_DFFLC.O
+Info:    routing  4.79  6.18 Net unit3.channel[1].odd.core.ext[3][1] (12,14) -> (16,2)
+Info:                          Sink unit3.channel[1].odd.core.rows[1].pq[3]_SB_DFF_Q_D_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO$CARRY.I3
+Info:                          Defined in:
+Info:                               /share/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.87  7.05 Source unit3.channel[1].odd.core.rows[1].pq[3]_SB_DFF_Q_D_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO$CARRY.O
+Info:    routing  1.76  8.82 Net unit3.channel[1].odd.core.rows[1].pq[3]_SB_DFF_Q_D_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_I0 (16,2) -> (16,2)
+Info:                          Sink unit3.channel[1].odd.core.rows[1].pq[3]_SB_DFF_Q_D_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO$CARRY.I1
+Info:      logic  0.68  9.49 Source unit3.channel[1].odd.core.rows[1].pq[3]_SB_DFF_Q_D_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO$CARRY.COUT
+Info:    routing  0.00  9.49 Net unit3.channel[1].odd.core.rows[1].pq[3]_SB_DFF_Q_D_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI (16,2) -> (16,2)
+Info:                          Sink unit3.channel[1].odd.core.rows[1].pq[3]_SB_DFF_Q_D_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               /share/ice40/arith_map.v:62.5-70.4
+Info:                               /share/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.28  9.77 Source unit3.channel[1].odd.core.rows[1].pq[3]_SB_DFF_Q_D_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  9.77 Net unit3.channel[1].odd.core.rows[1].pq[3]_SB_DFF_Q_D_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI (16,2) -> (16,2)
+Info:                          Sink unit3.channel[1].odd.core.rows[1].pq[3]_SB_DFF_Q_D_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               /share/ice40/arith_map.v:62.5-70.4
+Info:                               /share/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.28  10.05 Source unit3.channel[1].odd.core.rows[1].pq[3]_SB_DFF_Q_D_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  10.05 Net unit3.channel[1].odd.core.rows[1].pq[3]_SB_DFF_Q_D_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI (16,2) -> (16,2)
+Info:                          Sink unit3.channel[1].odd.core.rows[1].pq[3]_SB_DFF_Q_D_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               /share/ice40/arith_map.v:62.5-70.4
+Info:                               /share/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.28  10.32 Source unit3.channel[1].odd.core.rows[1].pq[3]_SB_DFF_Q_D_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.COUT
+Info:    routing  0.66  10.99 Net unit3.channel[1].odd.core.rows[1].pq[3]_SB_DFF_Q_D_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI (16,2) -> (16,2)
+Info:                          Sink unit3.channel[1].odd.core.rows[1].pq[3]_SB_DFF_Q_D_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.I3
+Info:                          Defined in:
+Info:                               /share/ice40/arith_map.v:62.5-70.4
+Info:                               /share/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.87  11.86 Source unit3.channel[1].odd.core.rows[1].pq[3]_SB_DFF_Q_D_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.O
+Info:    routing  4.04  15.90 Net unit3.channel[1].odd.core.rows[0].pq[3]_SB_DFF_Q_3_D_SB_LUT4_O_I2_SB_LUT4_O_1_I3[2] (16,2) -> (5,6)
+Info:                          Sink unit3.channel[1].odd.core.rows[7].pq[3]_SB_DFF_Q_3_D_SB_LUT4_O_I2_SB_LUT4_O_1_I3_SB_LUT4_O_LC.I2
+Info:                          Defined in:
+Info:                               /share/ice40/cells_map.v:6.21-6.22
+Info:      logic  1.21  17.10 Source unit3.channel[1].odd.core.rows[7].pq[3]_SB_DFF_Q_3_D_SB_LUT4_O_I2_SB_LUT4_O_1_I3_SB_LUT4_O_LC.O
+Info:    routing  1.76  18.86 Net unit3.channel[1].odd.core.rows[7].pq[3]_SB_DFF_Q_3_D_SB_LUT4_O_I2_SB_LUT4_O_1_I3[3] (5,6) -> (5,7)
+Info:                          Sink unit3.channel[1].odd.core.rows[7].pq[3]_SB_DFF_Q_3_D_SB_LUT4_O_I2_SB_LUT4_O_1_LC.I3
+Info:                          Defined in:
+Info:                               /share/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.87  19.74 Source unit3.channel[1].odd.core.rows[7].pq[3]_SB_DFF_Q_3_D_SB_LUT4_O_I2_SB_LUT4_O_1_LC.O
+Info:    routing  2.95  22.69 Net unit3.channel[1].odd.core.rows[7].pq[3]_SB_DFF_Q_3_D_SB_LUT4_O_I2[2] (5,7) -> (7,8)
+Info:                          Sink unit3.channel[1].odd.core.rows[7].pq[3]_SB_DFF_Q_3_D_SB_LUT4_O_LC.I2
+Info:                          Defined in:
+Info:                               rtl/v3logic.v:65.26-65.71
+Info:                               /share/ice40/arith_map.v:62.5-70.4
+Info:                               /share/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.61  23.30 Source unit3.channel[1].odd.core.rows[7].pq[3]_SB_DFF_Q_3_D_SB_LUT4_O_LC.COUT
+Info:    routing  0.00  23.30 Net unit3.channel[1].odd.core.rows[7].pq[3]_SB_DFFSR_Q_R_SB_LUT4_I3_O[3] (7,8) -> (7,8)
+Info:                          Sink unit3.channel[1].odd.core.rows[7].pq[3]_SB_DFF_Q_2_D_SB_LUT4_O_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/v3logic.v:65.26-65.71
+Info:                               /share/ice40/arith_map.v:62.5-70.4
+Info:                               /share/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  23.58 Source unit3.channel[1].odd.core.rows[7].pq[3]_SB_DFF_Q_2_D_SB_LUT4_O_LC.COUT
+Info:    routing  0.56  24.13 Net unit3.channel[1].odd.core.rows[7].pq[3]_SB_DFF_Q_1_D_SB_LUT4_O_I2[3] (7,8) -> (7,9)
+Info:                          Sink unit3.channel[1].odd.core.rows[7].pq[3]_SB_DFF_Q_1_D_SB_LUT4_O_LC.CIN
+Info:                          Defined in:
+Info:                               rtl/v3logic.v:65.26-65.71
+Info:                               /share/ice40/arith_map.v:62.5-70.4
+Info:                               /share/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  24.41 Source unit3.channel[1].odd.core.rows[7].pq[3]_SB_DFF_Q_1_D_SB_LUT4_O_LC.COUT
+Info:    routing  0.66  25.07 Net unit3.channel[1].odd.core.rows[7].pq[3]_SB_DFF_Q_D_SB_LUT4_O_I2[3] (7,9) -> (7,9)
+Info:                          Sink unit3.channel[1].odd.core.rows[7].pq[3]_SB_DFF_Q_D_SB_LUT4_O_LC.I3
+Info:                          Defined in:
+Info:                               rtl/v3logic.v:65.26-65.71
+Info:                               /share/ice40/arith_map.v:62.5-70.4
+Info:                               /share/ice40/abc9_model.v:4.9-4.11
+Info:      setup  0.82  25.90 Source unit3.channel[1].odd.core.rows[7].pq[3]_SB_DFF_Q_D_SB_LUT4_O_LC.I3
+Info: 8.72 ns logic, 17.18 ns routing
+
+Info: Critical path report for cross-domain path '<async>' -> 'posedge CLK$SB_IO_IN_$glb_clk':
+Info:       type curr  total name
+Info:     source  0.00  0.00 Source RX$sb_io.D_IN_0
+Info:    routing  3.89  3.89 Net RX$SB_IO_IN (13,0) -> (7,1)
+Info:                          Sink RX_SB_LUT4_I3_LC.I3
+Info:                          Defined in:
+Info:                               rtl/top.v:7.39-7.41
+Info:      setup  0.82  4.72 Source RX_SB_LUT4_I3_LC.I3
+Info: 0.82 ns logic, 3.89 ns routing
+
+Info: Critical path report for cross-domain path 'posedge CLK$SB_IO_IN_$glb_clk' -> '<async>':
+Info:       type curr  total name
+Info:   clk-to-q  1.39  1.39 Source TX_SB_LUT4_O_I3_SB_DFFESR_Q_D_SB_LUT4_O_LC.O
+Info:    routing  5.45  6.84 Net TX_SB_LUT4_O_I3 (9,30) -> (13,12)
+Info:                          Sink TX_SB_LUT4_O_LC.I3
+Info:                          Defined in:
+Info:                               /share/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.87  7.72 Source TX_SB_LUT4_O_LC.O
+Info:    routing  4.25  11.97 Net TX$SB_IO_OUT (13,12) -> (15,0)
+Info:                          Sink TX$sb_io.D_OUT_0
+Info:                          Defined in:
+Info:                               rtl/top.v:7.55-7.57
+Info: 2.26 ns logic, 9.70 ns routing
+
+Info: Max frequency for clock 'CLK$SB_IO_IN_$glb_clk': 38.61 MHz (PASS at 12.00 MHz)
+
+Info: Max delay <async>                       -> posedge CLK$SB_IO_IN_$glb_clk: 4.72 ns
+Info: Max delay posedge CLK$SB_IO_IN_$glb_clk -> <async>                      : 11.97 ns
+
+Info: Slack histogram:
+Info:  legend: * represents 15 endpoint(s)
+Info:          + represents [1,15) endpoint(s)
+Info: [ 57435,  58568) |+
+Info: [ 58568,  59701) |****+
+Info: [ 59701,  60834) |*********+
+Info: [ 60834,  61967) |****************************+
+Info: [ 61967,  63100) |******************+
+Info: [ 63100,  64233) |************+
+Info: [ 64233,  65366) |**************+
+Info: [ 65366,  66499) |*********+
+Info: [ 66499,  67632) |**********************+
+Info: [ 67632,  68765) |***********+
+Info: [ 68765,  69898) |*************+
+Info: [ 69898,  71031) |****************+
+Info: [ 71031,  72164) |******************************************************+
+Info: [ 72164,  73297) |********************+
+Info: [ 73297,  74430) |**********************************+
+Info: [ 74430,  75563) |****************************************+
+Info: [ 75563,  76696) |*********************************************+
+Info: [ 76696,  77829) |************************************************************ 
+Info: [ 77829,  78962) |********************************************+
+Info: [ 78962,  80095) |************+
+
+Info: Program finished normally.

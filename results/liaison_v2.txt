@@ -1,0 +1,1 @@
+V2 | 512 vecteurs | 4096 résultats conformes | W 18674 cycles | lot 11694066 cycles | total 11712740 cycles | 976.062 ms

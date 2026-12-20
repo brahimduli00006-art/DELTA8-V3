@@ -1,0 +1,4 @@
+Post-traitement OK | P et Z | biais INT12, ReLU, scores et classes
+INT8 OK | 18 lots | 672 valeurs | 8 décalages, saturation et rejeu
+Magasin OK | 8512 ajouts | 42 relectures ciblées sur 14 banques | saturation et réemploi
+UART V3 OK | 75 lots | 10064 scores INT16 | 1075 classes | 17 NAK | étendu
