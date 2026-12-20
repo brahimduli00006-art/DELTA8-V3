@@ -1,0 +1,7 @@
+/build/
+/.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+/sauvegarde*.bin
+/essais-locaux/

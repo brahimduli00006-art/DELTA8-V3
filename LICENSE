@@ -1,0 +1,43 @@
+DELTA8 V3 • Règles de réutilisation
+Édition du 20 décembre 2026
+
+Copyright 2026 DELTA8 contributors
+Cette mention collective vise les droits détenus par les contributeurs,
+dans la mesure où ces droits existent. La conception a été assistée par IA.
+
+Deux licences selon la partie utilisée
+
+1. CERN Open Hardware Licence Version 2 – Permissive (CERN-OHL-P-2.0)
+
+Les contributeurs placent sous cette licence les sources matérielles DELTA8,
+y compris le Verilog de référence et de test, les plans, la maquette 3D,
+les rendus et le contenu original des résultats d’implantation. Les fichiers
+de programmation sont des produits de cette conception. Les destinataires
+doivent pouvoir accéder aux avis applicables aux produits.
+Voir LICENSES/CERN-OHL-P-2.0.txt et NOTICE.
+
+2. Apache License, Version 2.0 (Apache-2.0)
+
+Les contributeurs placent sous cette licence les logiciels originaux du
+projet, dont le pilote, les scripts de compilation et les tests Python,
+C++ et shell, ainsi que les guides pratiques en texte et l’exemple JSON.
+Voir LICENSES/Apache-2.0.txt et NOTICE.
+
+Les deux licences s’appliquent à des parties distinctes. La diffusion du kit
+complet suppose de conserver les textes et les avis propres à chaque partie.
+Les sources Verilog et le brochage sont accompagnés de fichiers .license.
+Pour les autres fichiers, consulter les en-têtes et REUSE.toml. Les fichiers
+générés associant plusieurs origines conservent les termes de chaque composant.
+
+Exceptions et garanties
+
+Les avis et textes de licence des tiers sont reproduits sous leurs conditions
+respectives. Le brochage de Project IceStorm et les déclarations de bibliothèque
+de Yosys conservent la licence ISC. Les polices intégrées gardent leurs licences
+d’origine. Voir NOTICE et THIRD_PARTY.md pour les attributions et le périmètre.
+Les licences portent sur le projet DELTA8. Elles ne confèrent aucun droit de
+propriété sur le FPGA Lattice, la carte iCEBreaker ou les marques citées.
+
+Le projet et les produits sont fournis sans garantie dans les limites des
+textes applicables. Le présent guide indique le périmètre des licences.
+Les textes originaux joints dans LICENSES/ font foi.

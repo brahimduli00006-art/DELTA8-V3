@@ -1,0 +1,31 @@
+version = 1
+
+# Les sources Verilog et le brochage restent inchangés.
+# Leurs avis se trouvent à côté de chaque source, avec le suffixe .license.
+# Les scripts et les tests logiciels portent leur propre en-tête.
+
+[[annotations]]
+path = ["README.md", "LICENSE", "NOTICE", "THIRD_PARTY.md", "MANIFEST.sha256", "requirements.txt", "host/exemple.json", "docs/ESSAIS-CARTE.md", ".gitignore"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 DELTA8 contributors"
+SPDX-License-Identifier = "Apache-2.0"
+
+[[annotations]]
+path = ["board/*.bin", "implementation/*.asc", "implementation/placement-*.json", "modeles/*", "results/*", "tests/reference_v2/*.txt", "tests/reference_v2/*.csv", "tests/reference_v2/*.json"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 DELTA8 contributors"
+SPDX-License-Identifier = "CERN-OHL-P-2.0"
+
+# Les modules de bibliothèque inclus dans les deux JSON restent sous ISC.
+[[annotations]]
+path = ["implementation/synthese-*.json"]
+precedence = "override"
+SPDX-FileCopyrightText = ["2026 DELTA8 contributors", "2012 - 2026 Claire Xenia Wolf <claire@yosyshq.com>"]
+SPDX-License-Identifier = "CERN-OHL-P-2.0 AND ISC"
+
+# Les deux licences de polices concernent uniquement les polices incorporées.
+[[annotations]]
+path = ["docs/Delta8-V3-Dossier.pdf"]
+precedence = "override"
+SPDX-FileCopyrightText = ["2026 DELTA8 contributors", "2020 The Space Grotesk Project Authors", "2017 IBM Corp. with Reserved Font Name Plex", "2019 IBM Corp.", "2003 Bitstream, Inc."]
+SPDX-License-Identifier = "CERN-OHL-P-2.0 AND OFL-1.1 AND Bitstream-Vera"
