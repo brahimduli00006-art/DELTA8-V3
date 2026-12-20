@@ -1,0 +1,21 @@
+SPDX-FileCopyrightText: 2012 - 2022 Claire Xenia Wolf <claire@yosyshq.com>
+SPDX-License-Identifier: ISC
+
+Project IceStorm, examples/icebreaker/icebreaker.pcf
+https://github.com/YosysHQ/icestorm/blob/main/examples/icebreaker/icebreaker.pcf
+2026-12-20 • DELTA8 uses CLK, RX and TX only, without -nowarn.
+Local comments identify the target and link to the reference.
+
+Copyright (C) 2012 - 2022  Claire Xenia Wolf <claire@yosyshq.com>
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.

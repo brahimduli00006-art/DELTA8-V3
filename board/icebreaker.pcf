@@ -1,0 +1,5 @@
+# iCEBreaker 1.0e / iCE40UP5K-SG48. Noms vus du FPGA.
+# https://github.com/YosysHQ/icestorm/blob/main/examples/icebreaker/icebreaker.pcf
+set_io CLK 35
+set_io RX 6
+set_io TX 9
