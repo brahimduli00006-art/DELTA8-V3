@@ -1,0 +1,11 @@
+Digits 8 × 8, 1437 images pour l’entraînement, 360 pour le test.
+Couche 64 → 16 : 32 tuiles × 360 images, 1240 choix différentiels V2.
+Couche 16 → 10 : 8 tuiles × 360 images, 64 choix différentiels V2.
+Flottant sur CPU : 339/360 corrects (94.17%).
+Quantifié, RTL + CPU : 342/360 corrects (95.00%).
+14400 appels par variante, 115200 sorties INT16 conformes à NumPy par variante.
+V2 choisit la différence 1304 fois (9.06%).
+Sommes des latences start → done en cycles, MAC classique 57600, colonnes non nulles 29186, V2 27858, V1 66254, plans directs 74990.
+Réduction V2 contre MAC 51.64%, contre colonnes non nulles 4.55%.
+En comptant aussi le cycle d’acceptation par appel et les 40 chargements de poids, V2 42298, colonnes non nulles 43626, MAC 72040.
+Hors échanges avec l’hôte, cumul des tuiles, biais, échelles, ReLU et argmax.
